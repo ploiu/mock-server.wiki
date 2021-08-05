@@ -1,0 +1,43 @@
+Sometimes you don't want to use a GUI, or you're not able to due to certain limits. This page will tell you how to create routes without the use of the UI.
+
+# Config Format
+```js
+{
+  "configVersion": "1.0",
+  "routes": [
+    {
+      "title": "string",
+      "url": "string", // must start with a /
+      "method": "string", // GET|PUT|POST|DELETE|HEAD|CONNECT|TRACE|OPTIONS|PATCH
+      "responseHeaders": {
+        "headerName": "headerValue"
+      },
+      "response": "string", // raw json works as well
+      "responseStatus": 200 // any valid http status code
+    }
+  ]
+}
+```
+
+The response may use variables from the url (see [here - TODO]()), the format for this is `{{variableName:defaultValue}}`
+
+An example config file with a single route may look like this:
+```json
+{
+  "configVersion": "1.0",
+  "routes": [
+    {
+      "title": "Example Route",
+      "url": "/HelloWorld/:name?:age",
+      "method": "GET",
+      "responseHeaders": {
+        "Content-Type": "text/plain"
+      },
+      "response": "Hello, {{name}}! You are {{age}} years old",
+      "responseStatus": 200
+    }
+  ]
+}
+```
+# Updating config during runtime
+You can update the routes that the server listens for without having to restart the server. All you have to do is save your route file and make a `POST` request to the server's `/refreshConfig` route. By default, the url to hit this will be `http://localhost:8000/refreshConfig`
