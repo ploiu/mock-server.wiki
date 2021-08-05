@@ -19,7 +19,7 @@ Sometimes you don't want to use a GUI, or you're not able to due to certain limi
 }
 ```
 
-The response may use variables from the url (see [here - TODO]()), the format for this is `{{variableName:defaultValue}}`
+The response may use variables from the url (see [here](https://github.com/ploiu/mock-server/wiki/Url-Format#path-and-query-variable-syntax) on how to use url variables), the format for this is `{{variableName:defaultValue}}`
 
 An example config file with a single route may look like this:
 ```json
