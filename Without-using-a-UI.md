@@ -41,3 +41,7 @@ An example config file with a single route may look like this:
 ```
 # Updating config during runtime
 You can update the routes that the server listens for without having to restart the server. All you have to do is save your route file and make a `POST` request to the server's `/refreshConfig` route. By default, the url to hit this will be `http://localhost:8000/refreshConfig`
+
+# Route Log
+The route log exists in the command line version, though it is slimmed down compared to the UI. While you can see if a request hit the server, you cannot see the headers or body. This is to prevent large request headers and bodies from completely filling up the console:<br>
+![command line route log](https://github.com/ploiu/mock-server/blob/wiki_assets/routeLog.png)
