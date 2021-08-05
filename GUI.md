@@ -5,7 +5,7 @@ Upon loading for the first time, you will see a UI that looks like this (note th
 ![initial page](https://github.com/ploiu/mock-server/blob/wiki_assets/initial.png)
 
 # Editing
-On the left is a sidebar that lists all the mock routes you have set up, as long as a save button to save all your routes, and a new button to create a new route. Clicking on the add new button will show a screen like this:
+On the left is a sidebar that lists all the mock routes you have set up, a save button to save all your routes, and a new button to create a new route. Clicking on the add new button will show a screen like this:
 ![blank add new screen](https://github.com/ploiu/mock-server/blob/wiki_assets/addNew.png)
 
 Once you've edited the route and are happy with it, be sure to click the save button at the top of the route list sidebar. If everything saved successfully, you should see a message stating so:
