@@ -1,5 +1,8 @@
 Sometimes you don't want to use a GUI, or you're not able to due to certain limits. This page will tell you how to create routes without the use of the UI.
 
+# Config Location
+By default, the config file is located at `./config.json`. This can be changed by passing the `--config` flag when running the mock server and specifying a location.
+
 # Config Format
 ```js
 {
