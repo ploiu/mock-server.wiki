@@ -15,6 +15,11 @@ Optional parameters are accepted as well, and to mark a variable as optional, si
 - `/test?:name?&:age`
 - `/test/:name??:age`
 
+With query params, you can also let the mock endpoint accept anything:
+- `/test?:*`
+- `/test?:variable&:*`
+They also can be pulled out into variables as well.
+
 As you can see, optional and mandatory variables can be mixed. In the event a mock endpoint is hit without including optional variables, the variables will be filled in on a first come first serve basis. E.G.: <br>
 ```
 /test/:name?/:age/:favoriteColor?
