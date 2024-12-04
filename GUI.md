@@ -9,7 +9,7 @@ Routes are listed on the left, each with an `enabled` toggle that enables/disabl
 
 ![image](https://github.com/user-attachments/assets/a6bf3a40-91f5-4f95-ba30-d7236a26c4aa)
 
-The url editor highlights [path and query variables](https://github.com/ploiu/mock-server/wiki/Url-Format#path-and-query-variable-syntax), making it easy to see which parts of the url are variable. 
+The url editor highlights [path and query variables](https://github.com/ploiu/mock-server/wiki/Url-Format), making it easy to see which parts of the url are variable. 
 
 ## Passthrough Routes
 Routes with the `passthrough` route type selected will show fewer options, and will forward the entire request to the redirect url
