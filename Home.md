@@ -2,6 +2,12 @@ Welcome to the mock-server wiki!
 
 This wiki serves as a simple guide for using the mock server from both the command line and the GUI. 
 
+# What This Application Does
+server that allows you to mock out endpoints to aid in development work. It includes a request/response log, variable path/query matching, portable config, a GUI, and the ability to enable/disable mocks. 
+
+# What this Application Does Not Do
+This application _does not_ sniff network traffic. You need to be able to point your requests from your application to the mock server. 
+
 # Getting Started
 Doing development work?: `deno task dev`
 
